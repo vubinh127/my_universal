@@ -620,7 +620,7 @@ scene.add(planet);
 
 // ---- TẠO CÁC VÒNG CHỮ QUAY QUANH HÀNH TINH ----
 const ringTexts = [
-  'Việt Nam',
+  'Anh yêu em ở mọi vũ trụ',
   "Vũ Lê Bình",
   "Nguyễn Thị Vân Anh",
   "20/03/2021",
